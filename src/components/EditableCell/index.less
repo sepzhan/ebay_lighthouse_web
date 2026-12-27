@@ -1,0 +1,84 @@
+@import '~antd/es/style/themes/default.less';
+
+:global(.editable-cell) {
+  position: relative;
+}
+
+.editableCellValueWrap {
+  position: relative;
+  display: flex;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 3px 30px 2px 5px;
+  border-radius: 2.01px;
+  box-shadow: 0 0 0 0 transparent;
+  cursor: text;
+  transition: box-shadow 150ms ease-in 0ms;
+}
+
+.saveOptions {
+  position: absolute;
+  top: 100%;
+  right: 30px;
+  z-index: 1;
+  padding: 3px;
+  background-color: @body-background;
+  border: 1px solid @popover-customize-border-color;
+  border-top: none;
+  border-radius: 0 0 3px 3px;
+  outline: none;
+  box-shadow: 0 3px 6px fade(@border-color-base, 20%);
+
+  :global {
+    .ant-form-item-control-input {
+      min-height: 24px;
+    }
+
+    .ant-btn-icon-only {
+      width: 24px;
+      height: 24px;
+      font-size: 14px;
+      background-color: if((@theme=dark), rgba(255, 255, 255, 0.2), rgba(9, 30, 66, 0.08));
+      border: 1px solid transparent;
+      border-radius: 3.01px;
+      transition: background-color 0.1s ease-out;
+    }
+
+    .ant-btn-icon-only > * {
+      font-size: 14px;
+    }
+
+    .anticon {
+      font-size: 14px;
+    }
+  }
+}
+
+.editableCellValueWrap :global(.anticon-edit) {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+  box-sizing: border-box;
+  width: 24px;
+  height: auto;
+  margin: 0;
+  padding-top: 4px;
+  background-color: if((@theme=dark), rgba(255, 255, 255, 0.2), rgba(9, 30, 66, 0.13));
+  background-repeat: no-repeat;
+  background-position: 4px 4px;
+  border-left: 1px solid @border-color-base;
+  cursor: pointer;
+  opacity: 0;
+}
+
+:global(.editable-row:hover) .editableCellValueWrap {
+  box-shadow: 0 0 0 1px @border-color-base;
+}
+
+:global(.editable-row:hover .anticon-edit) {
+  z-index: auto;
+  opacity: 1;
+  transition: opacity 150ms ease-in 0ms;
+}

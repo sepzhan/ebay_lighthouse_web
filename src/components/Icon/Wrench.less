@@ -1,0 +1,25 @@
+@keyframes wrench-animation {
+  50% {
+    transform: rotate(0deg);
+  }
+  0%,
+  100% {
+    transform: rotate(45deg);
+  }
+}
+
+.wrench,
+.wrenchGear {
+  transform-origin: center;
+  animation-name: wrench-animation;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+}
+
+.wrench {
+  animation-delay: -0.833333s;
+}
+
+.wrenchGear {
+  animation-delay: -0.916667s;
+}

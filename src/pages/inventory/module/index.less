@@ -1,0 +1,21 @@
+@import '~antd/es/style/themes/default.less';
+
+.deviceEnumOptionLabel {
+  :global(.ant-badge-status) {
+    position: relative;
+    left: 2px;
+  }
+
+  code {
+    position: absolute;
+    right: 14px;
+    bottom: 2px;
+    margin: 0 1px;
+    padding: 0.2em 0.4em;
+    font-size: 0.65em;
+    line-height: 18px;
+    background-color: if((@theme=dark), rgba(255, 255, 255, 0.08), #f5f5f5);
+    border: 1px solid if((@theme=dark), #303030, #f0f0f0);
+    border-radius: 3px;
+  }
+}

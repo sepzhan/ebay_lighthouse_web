@@ -1,0 +1,37 @@
+@import '~antd/es/style/themes/default.less';
+
+:global {
+  .ant-collapse {
+    .ant-steps-item-process .ant-steps-item-icon {
+      background-color: @component-background;
+      border-color: @blue-base;
+      > .ant-steps-icon {
+        color: @blue-base;
+      }
+    }
+    .ant-steps-item-wait .ant-steps-item-icon {
+      background-color: @component-background;
+      border-color: @disabled-color;
+      > .ant-steps-icon {
+        color: @disabled-color;
+      }
+    }
+    .ant-steps-item-finish .ant-steps-item-icon {
+      background-color: @component-background;
+      border-color: @blue-base;
+      > .ant-steps-icon {
+        color: @blue-base;
+      }
+    }
+    .ant-steps-item-error .ant-steps-item-icon {
+      background-color: @component-background;
+      border-color: @error-color;
+      > .ant-steps-icon {
+        color: @error-color;
+      }
+    }
+  }
+  .ant-steps-item-title {
+    width: 100%;
+  }
+}
